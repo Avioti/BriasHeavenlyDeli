@@ -1,0 +1,52 @@
+═════════════════════════════════════════════
+     BRIA'S HEAVENLY DELI - RECEIPT
+═════════════════════════════════════════════
+
+Date: 2026-01-16 12:56:09
+
+Order Details:
+════════════════════════════════════════
+
+Sandwich #1: Taurus - Oxtail Grilled Cheese
+  Size: Medium (8")
+  Bread: White (toasted)
+  Meats: Braised Oxtail
+  Cheeses: Cheddar Cheese, Mozzarella Cheese
+  Toppings: Caramelized Onions
+  Sauces: Butter
+Price: $10.50
+────────────────────────────────────────
+
+Apple Slices - $1.00
+Iced Tea (Medium) - $2.50
+Sandwich #2: Aries - Spicy Jerk Chicken Sandwich
+  Size: Medium (8")
+  Bread: White (toasted)
+  Meats: Jerk Chicken
+  Cheeses: Pepper Jack Cheese
+  Toppings: Mango Slaw, Pineapple Slaw
+  Sauces: Jerk Aioli
+Price: $9.25
+────────────────────────────────────────
+
+Cookie - $1.25
+Root Beer (Large) - $3.00
+Sandwich #3: Custom Sandwich
+  Size: Large (12")
+  Bread: Wrap (toasted)
+  Meats: Bacon, Chicken, Steak
+  Cheeses: Mozzarella, Cheddar
+  Toppings: Mushrooms, Onions, Jalapeños, Pickles, Lettuce, Tomatoes, Guacamole
+  Sauces: Chipotle Mayo
+Price: $14.50
+────────────────────────────────────────
+
+Water (Small) - $2.00
+════════════════════════════════════════
+TOTAL: $44.00
+
+─────────────────────────────────────────────
+     Thank you for ordering from
+       Bria's Heavenly Deli!
+        See you again soon!
+═════════════════════════════════════════════

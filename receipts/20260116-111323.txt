@@ -1,0 +1,28 @@
+═════════════════════════════════════════════
+     BRIA'S HEAVENLY DELI - RECEIPT
+═════════════════════════════════════════════
+
+Date: 2026-01-16 11:13:23
+
+Order Details:
+════════════════════════════════════════
+
+Sandwich #1: Custom Sandwich
+  Size: Small (4")
+  Bread: Wheat (toasted)
+  Meats: Salami
+  Cheeses: Swiss
+  Toppings: Lettuce, Tomatoes, Peppers, Pickles
+  Sauces: Mayo, Mustard, Ranch, Thousand Island
+Price: $7.25
+────────────────────────────────────────
+
+Cookie - $1.25
+════════════════════════════════════════
+TOTAL: $8.50
+
+─────────────────────────────────────────────
+     Thank you for ordering from
+       Bria's Heavenly Deli!
+        See you again soon!
+═════════════════════════════════════════════
